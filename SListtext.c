@@ -27,6 +27,18 @@ void test02()
     SLTpushback(&phead,5);
     SLTpushfront(&phead,985);
     SLTprint(phead);
+    SLTpopback(&phead);
+    SLTprint(phead);
+    SLTpopfront(&phead);
+    SLTprint(phead);
+    SLTnode*text = SLTfind(phead,4);
+    SLTpushinsertfront(&phead,text,211);
+    SLTprint(phead);
+    SLTpushinsertback(&phead,text,321);
+    SLTprint(phead);
+    SLTpopinsertafter(&phead,text);
+    //SLTpopinsert(&phead,text);
+    SLTprint(phead);
 }
 
 
